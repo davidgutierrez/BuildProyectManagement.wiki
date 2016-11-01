@@ -1,3 +1,1 @@
 # Estado del Arte
-
-# Bibliografia

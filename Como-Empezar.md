@@ -1,0 +1,2 @@
+## Guía de instalación
+## Recomendaciones
